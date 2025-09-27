@@ -21,9 +21,8 @@
             <img v-if="dogImg" :src="dogImg" class="dog-img" />
           </transition>
         
-          <div v-if="isLoading" class="loading-overlay" aria-live="polite" aria-busy="true">
-            <div class="loader" aria-hidden="true"></div>
-            <span class="sr-only">Loading…</span>
+          <div v-if="isLoading" class="loading-overlay">
+            <div class="loader"></div>
           </div>
         
           <div v-if="isLoading && !dogImg" class="skeleton"></div>

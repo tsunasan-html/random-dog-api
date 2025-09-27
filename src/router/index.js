@@ -21,7 +21,12 @@ const routes = [
     path: '/about',
     name: 'About',
     component: AboutView
+  },
+  {
+    path: '*',
+    redirect: '/'
   }
+  
 ]
 
 const router = new VueRouter({
